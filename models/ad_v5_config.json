@@ -1,0 +1,15 @@
+{
+  "mix": 0.5,
+  "threshold": 0.5499999999999999,
+  "overlap": 0.65,
+  "validation": {
+    "tp": 19,
+    "fp": 6,
+    "fn": 6,
+    "precision": 0.76,
+    "recall": 0.76,
+    "f1": 0.76
+  },
+  "gate": 0.2008071362511567,
+  "validation_gate_retained_fraction": 0.03823271012191926
+}
